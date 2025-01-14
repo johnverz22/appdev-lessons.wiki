@@ -40,126 +40,117 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
 
 ---
 
-### Step 2: Connect to GitHub
-1. **Create a GitHub Account**:
-   - Sign up at [github.com](https://github.com/).
-2. **Generate an SSH Key**:
-   - Run the following to generate an SSH key:
-     ```bash
-     ssh-keygen -t ed25519 -C "youremail@example.com"
-     ```
-   - Copy the public key to GitHub:
-     ```bash
-     cat ~/.ssh/id_ed25519.pub
-     ```
-   - Go to your GitHub account > Settings > SSH and GPG keys > New SSH key. Paste the key and save.
+## Part 1: Initialize a Local Repository and Add a Remote
 
----
-
-### Step 3: Set Up Git in VS Code
-1. **Install Git Extension**:
-   - Open VS Code and go to the Extensions view (`Ctrl+Shift+X`).
-   - Search for "Git" and install the built-in Git tools.
-2. **Enable Git in Your Project**:
-   - Open your project folder in VS Code.
-   - Initialize a Git repository:
-     ```bash
-     git init
-     ```
-
----
-
-## Lesson 2: Common Developer Workflow
-
-### Step 1: Clone a GitHub Repository
-1. Open a terminal and navigate to the folder where you want to clone the repository.
-2. Use the following command to clone:
+### Step 1: Initialize a Git Repository Locally
+1. Open your project folder in VS Code.
+2. Open the integrated terminal in VS Code (`Ctrl+`` or View > Terminal`).
+3. Run the following command to initialize a Git repository in your project folder:
    ```bash
-   git clone git@github.com:username/repository.git
+   git init
    ```
-3. Open the cloned folder in VS Code:
+   - This creates a `.git` folder, marking the directory as a Git repository.
+
+---
+
+### Step 2: Configure Git Locally
+1. Set up your username and email for this repository:
+   ```bash
+   git config --local user.name "Your Name"
+   git config --local user.email "youremail@example.com"
+   ```
+2. Verify the local configuration:
+   ```bash
+   git config --list --local
+   ```
+
+---
+
+### Step 3: Rename the Default Branch to `main`
+1. Check the current branch name:
+   ```bash
+   git branch
+   ```
+   - By default, the branch may be called `master` or something else.
+
+2. Rename the branch to `main`:
+   ```bash
+   git branch -m main
+   ```
+
+3. Verify the rename:
+   ```bash
+   git branch
+   ```
+
+---
+
+### Step 4: Create a Repository on GitHub
+1. Log in to your GitHub account.
+2. Click the **+** icon (top-right corner) and select **New repository**.
+3. Fill in the repository name and set it to **Public**.
+4. Do not initialize with a README, `.gitignore`, or license (this avoids conflicts with your local repository).
+5. Click **Create repository**.
+
+---
+
+### Step 5: Add the Remote Repository
+1. Copy the **HTTPS URL** of the repository from GitHub.
+   Example: `https://github.com/username/repository.git`
+2. Link the local repository to the remote:
+   ```bash
+   git remote add origin https://github.com/username/repository.git
+   ```
+3. Verify the remote:
+   ```bash
+   git remote -v
+   ```
+
+---
+
+### Step 6: Push Your Code to GitHub
+1. Stage and commit your changes:
+   ```bash
+   git add .
+   git commit -m "Initial commit"
+   ```
+2. Push the changes to GitHub, setting the upstream to the `main` branch:
+   ```bash
+   git push -u origin main
+   ```
+
+---
+
+## Part 2: Cloning an Existing Repository
+
+### Step 1: Clone the Repository
+1. Copy the **HTTPS URL** of the repository from GitHub.
+   Example: `https://github.com/username/repository.git`
+2. Open the terminal and navigate to the folder where you want to clone the repository.
+3. Run the following command:
+   ```bash
+   git clone https://github.com/username/repository.git
+   ```
+4. Open the cloned repository in VS Code:
    ```bash
    code repository
    ```
 
 ---
 
-### Step 2: Track Changes Locally
-1. **Check File Status**:
+### Step 2: Set Up Git Locally
+1. Configure your local username and email for this repository:
    ```bash
-   git status
-   ```
-2. **Stage Changes**:
-   - Add all changes:
-     ```bash
-     git add .
-     ```
-   - Or add specific files:
-     ```bash
-     git add filename
-     ```
-3. **Commit Changes**:
-   ```bash
-   git commit -m "Your commit message"
+   git config --local user.name "Your Name"
+   git config --local user.email "youremail@example.com"
    ```
 
 ---
 
-### Step 3: Push Changes to GitHub
-1. **Add a Remote** (if not already set):
-   ```bash
-   git remote add origin git@github.com:username/repository.git
-   ```
-2. **Push Changes**:
-   ```bash
-   git push origin main
-   ```
+### Summary: Developer Workflow Overview
 
----
-
-### Step 4: Pull Updates from GitHub
-1. **Fetch and Merge Changes**:
-   ```bash
-   git pull origin main
-   ```
-
----
-
-### Step 5: Resolve Merge Conflicts
-1. Open the conflicting files in VS Code.
-2. Look for conflict markers (`<<<<<`, `>>>>>`) and manually resolve them.
-3. Mark the conflicts as resolved:
-   ```bash
-   git add resolvedfile
-   ```
-4. Commit the resolution:
-   ```bash
-   git commit -m "Resolved merge conflict"
-   ```
-
----
-
-### Step 6: View Git History
-- Use the following to see a list of commits:
-  ```bash
-  git log
-  ```
-- For a one-line summary:
-  ```bash
-  git log --oneline
-  ```
-
----
-
-## Summary: Developer Workflow Overview
-
-1. **Clone**: Start working on a project by cloning the repository.
-2. **Branch** (Optional): Create a new branch for your feature or fix.
-   ```bash
-   git branch branch-name
-   git checkout branch-name
-   ```
-3. **Track Changes**: Use `git add` and `git commit` to track your progress.
-4. **Push**: Upload your changes to GitHub.
-5. **Pull**: Stay updated with changes from others.
-6. **Merge**: Integrate changes from branches or resolve conflicts.
+1. **Initialize or Clone**: Start by initializing a local repository or cloning an existing one.
+2. **Rename Branch**: Set your default branch to `main` for consistency.
+3. **Add Remote**: Link your local repository to GitHub for syncing.
+4. **Track Changes**: Use `git add`, `git commit`, and `git push` to manage your code.
+5. **Collaborate**: Pull updates and resolve conflicts as needed.
