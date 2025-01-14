@@ -16,7 +16,7 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
 
 ---
 
-## Lesson 1: Setting Up Git and GitHub in VS Code
+## Setting Up Git and GitHub in VS Code
 
 ### Prerequisites
 1. **Install Git**:
