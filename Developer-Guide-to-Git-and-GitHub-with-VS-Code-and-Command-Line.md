@@ -30,8 +30,8 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
 ### Step 1: Configure Git
 1. Open a terminal and run the following commands to set your name and email (used for Git commits):
    ```bash
-   git config --global user.name "Your Name"
-   git config --global user.email "youremail@example.com"
+   git config --local user.name "Your Name"
+   git config --local user.email "youremail@example.com"
    ```
 2. Verify your settings:
    ```bash
