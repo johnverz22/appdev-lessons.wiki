@@ -131,13 +131,3 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
    git config --local user.name "Your Name"
    git config --local user.email "youremail@example.com"
    ```
-
----
-
-### Summary: Developer Workflow Overview
-
-1. **Initialize or Clone**: Start by initializing a local repository or cloning an existing one.
-2. **Rename Branch**: Set your default branch to `main` for consistency.
-3. **Add Remote**: Link your local repository to GitHub for syncing.
-4. **Track Changes**: Use `git add`, `git commit`, and `git push` to manage your code.
-5. **Collaborate**: Pull updates and resolve conflicts as needed.
