@@ -110,6 +110,16 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
 
 ---
 
+### Step 6: Pull Updates from GitHub
+As development progresses, other members of the developers team may have updated the remote repository. Or, you may be on a separate working unit and want to fetch your update from your other unit whose updates are already pushed to the remote repository.
+1. To fetch or get updates from remote repository
+   ```bash
+   git pull --rebase origin main
+   ```
+
+
+---
+
 ## Part 2: Cloning an Existing Repository
 
 ### Step 1: Clone the Repository
