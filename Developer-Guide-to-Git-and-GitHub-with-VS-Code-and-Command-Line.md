@@ -14,6 +14,8 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
 - **GitHub** is a cloud-based platform for hosting and managing Git repositories.
 - It provides additional tools like issue tracking, pull requests, and project management.
 
+![git_github](https://github.com/user-attachments/assets/47a54175-b141-4496-96f6-52db7681509a)
+
 ---
 
 ## Setting Up Git and GitHub in VS Code
