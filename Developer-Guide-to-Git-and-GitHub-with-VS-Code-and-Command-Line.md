@@ -108,8 +108,6 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
    git push -u origin main
    ```
 
-
-![git_workflow](https://github.com/user-attachments/assets/ff48d104-8a9a-4ef4-8217-b1ed9d811a5c)
 ---
 
 ### Step 6: Pull Updates from GitHub
@@ -119,7 +117,7 @@ As development progresses, other members of the developers team may have updated
    git pull --rebase origin main
    ```
 
-
+![git_workflow](https://github.com/user-attachments/assets/ff48d104-8a9a-4ef4-8217-b1ed9d811a5c)
 ---
 
 ## Part 2: Cloning an Existing Repository
