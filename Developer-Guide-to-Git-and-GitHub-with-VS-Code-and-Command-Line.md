@@ -105,7 +105,7 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
    ```bash
    git push -u origin main
    ```
-   -- If you receive error such as permission denied, [#logging-out-of-gitHub-on-shared-computers](log out of other accounts and log your own).
+   - If you receive error such as permission denied, [log out of other accounts and log your own](#logging-out-of-gitHub-on-shared-computers).
 ---
 
 ### Step 7: Pull Updates from GitHub
