@@ -45,12 +45,12 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
 ### Step 2: Configure Git Locally
 1. Set up your username and email for this repository:
    ```bash
-   git config --local user.name "Your Name"
-   git config --local user.email "youremail@example.com"
+   git config --global user.name "Your Name"
+   git config --global user.email "youremail@example.com"
    ```
 2. Verify the local configuration:
    ```bash
-   git config --list --local
+   git config --list --global
    ```
 
 ---
