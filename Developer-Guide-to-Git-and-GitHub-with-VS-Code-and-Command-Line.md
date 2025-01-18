@@ -1,5 +1,3 @@
-# Developer Guide to Git and GitHub with VS Code and Command Line
-
 This guide is a beginner-friendly introduction to using Git and GitHub with **Visual Studio Code (VS Code)** and the **command line**. It covers installation, setup, and common workflows to help developers track changes and collaborate effectively.
 
 ---
@@ -107,10 +105,10 @@ This guide is a beginner-friendly introduction to using Git and GitHub with **Vi
    ```bash
    git push -u origin main
    ```
-
+   -- If you receive error such as permission denied, [#logging-out-of-gitHub-on-shared-computers](log out of other accounts and log your own).
 ---
 
-### Step 6: Pull Updates from GitHub
+### Step 7: Pull Updates from GitHub
 As development progresses, other members of the developers team may have updated the remote repository. Or, you may be on a separate working unit and want to fetch your update from your other unit whose updates are already pushed to the remote repository.
 1. To fetch or get updates from remote repository
    ```bash
@@ -142,4 +140,25 @@ As development progresses, other members of the developers team may have updated
    ```bash
    git config --local user.name "Your Name"
    git config --local user.email "youremail@example.com"
+   ```
+
+---
+
+# Logging Out of GitHub on Shared Computers
+## On Windows
+1. Open the terminal and run:
+   ```bash
+   git credential-manager github list
+   ```
+   This lists all the currently logged accounts.
+
+2. To logout individual listed account run:
+   ```bash
+   git credential-manager github logout <username>
+   ```
+
+## On macOS/Linux:
+   Clear saved credentials from the Git credential store:
+   ```bash
+   git credential-cache exit
    ```
