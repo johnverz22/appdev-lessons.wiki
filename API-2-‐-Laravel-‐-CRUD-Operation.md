@@ -49,19 +49,19 @@ Before installing Laravel, ensure you have:
 
 ```
 laravel-project/
-├── app/                 # Core application code
+├── app/                # Core application code
 │   ├── Http/           # Controllers, Middleware, Requests
 │   ├── Models/         # Eloquent model classes
 │   └── Providers/      # Service providers
 ├── config/             # Configuration files
 ├── database/           # Migrations, seeds, factories
-├── public/            # Web server entry point
-├── resources/         # Views, raw assets
-├── routes/            # Route definitions
-│   ├── api.php        # API routes
-│   └── web.php        # Web routes
-├── storage/           # Logs, cache, compiled files
-└── tests/             # Automated tests
+├── public/             # Web server entry point
+├── resources/          # Views, raw assets
+├── routes/             # Route definitions
+│   ├── api.php         # API routes
+│   └── web.php         # Web routes
+├── storage/            # Logs, cache, compiled files
+└── tests/              # Automated tests
 ```
 
 ### 1.4 Running the Development Server
