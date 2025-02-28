@@ -1,5 +1,3 @@
-# **Learning Outline: Blade Syntax & Techniques, Model Pagination, and DB Transactions Using Stored Procedures & Functions (MS SQL Server)**  
-
 ## **Module 1: Mastering Blade Syntax and Techniques**  
 ### **Objective:**  
 Understand Laravel's Blade templating engine and learn advanced techniques for structuring dynamic views efficiently.
